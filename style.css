@@ -1,0 +1,33 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: white; color: #141414; font: 14px/1.5 system-ui, sans-serif; }
+main { width: min(600px, 90%); margin: 40px auto; }
+h1 { margin: 0 0 22px; font-size: 21px; letter-spacing: -.5px; }
+h2 { font-size: 16px; margin: 32px 0 12px; }
+label, li div { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+label { font-weight: 500; margin: 16px 0 6px; }
+span, time, #empty { color: #666; font-size: 13px; font-weight: 400; }
+#count { margin-left: 5px; }
+input, textarea, button { font: inherit; color: inherit; background: white; }
+input, textarea {
+  display: block; width: 100%; padding: 10px 12px;
+  border: 1px solid #ccc; border-radius: 7px;
+}
+textarea { resize: vertical; min-height: 92px; }
+:focus-visible { outline: 2px solid black; outline-offset: 2px; }
+[aria-invalid="true"] { border-color: black; border-style: dashed; }
+small { display: block; margin-top: 5px; font-size: 13px; font-weight: 500; }
+small:empty { display: none; }
+button { cursor: pointer; border: 0; }
+form button { margin-top: 14px; padding: 9px 20px; border-radius: 7px; color: white; background: #111; }
+form button:hover { background: #333; }
+ul { padding: 0; margin: 0; list-style: none; border-top: 1px solid #ddd; }
+li { padding: 16px 0; border-bottom: 1px solid #ddd; overflow-wrap: anywhere; }
+li p { margin: 6px 0; white-space: pre-wrap; }
+li button { padding: 4px 0; color: #555; font-size: 13px; }
+li button:hover { color: black; text-decoration: underline; }
+#empty { margin: 20px 0; }
+@media (max-width: 560px) {
+  main { margin: 24px auto; }
+  input, textarea { font-size: 16px; }
+  form button { width: 100%; }
+}
